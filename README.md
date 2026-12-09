@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0066-plus-one](https://github.com/Sugindhara/sugi-sugindhara-java/tree/master/0066-plus-one) |
 | [1672-richest-customer-wealth](https://github.com/Sugindhara/sugi-sugindhara-java/tree/master/1672-richest-customer-wealth) |
+| [1929-concatenation-of-array](https://github.com/Sugindhara/sugi-sugindhara-java/tree/master/1929-concatenation-of-array) |
 ## Math
 |  |
 | ------- |
@@ -25,4 +26,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/Sugindhara/sugi-sugindhara-java/tree/master/0412-fizz-buzz) |
+| [1929-concatenation-of-array](https://github.com/Sugindhara/sugi-sugindhara-java/tree/master/1929-concatenation-of-array) |
 <!---LeetCode Topics End-->
