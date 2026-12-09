@@ -12,8 +12,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0066-plus-one](https://github.com/Sugindhara/sugi-sugindhara-java/tree/master/0066-plus-one) |
+| [0412-fizz-buzz](https://github.com/Sugindhara/sugi-sugindhara-java/tree/master/0412-fizz-buzz) |
 ## Matrix
 |  |
 | ------- |
 | [1672-richest-customer-wealth](https://github.com/Sugindhara/sugi-sugindhara-java/tree/master/1672-richest-customer-wealth) |
+## String
+|  |
+| ------- |
+| [0412-fizz-buzz](https://github.com/Sugindhara/sugi-sugindhara-java/tree/master/0412-fizz-buzz) |
+## Simulation
+|  |
+| ------- |
+| [0412-fizz-buzz](https://github.com/Sugindhara/sugi-sugindhara-java/tree/master/0412-fizz-buzz) |
 <!---LeetCode Topics End-->
