@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0066-plus-one](https://github.com/Sugindhara/sugi-sugindhara-java/tree/master/0066-plus-one) |
+| [1656-design-an-ordered-stream](https://github.com/Sugindhara/sugi-sugindhara-java/tree/master/1656-design-an-ordered-stream) |
 | [1672-richest-customer-wealth](https://github.com/Sugindhara/sugi-sugindhara-java/tree/master/1672-richest-customer-wealth) |
 | [1929-concatenation-of-array](https://github.com/Sugindhara/sugi-sugindhara-java/tree/master/1929-concatenation-of-array) |
 ## Math
@@ -43,4 +44,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/Sugindhara/sugi-sugindhara-java/tree/master/0069-sqrtx) |
+## Hash Table
+|  |
+| ------- |
+| [1656-design-an-ordered-stream](https://github.com/Sugindhara/sugi-sugindhara-java/tree/master/1656-design-an-ordered-stream) |
+## Design
+|  |
+| ------- |
+| [1656-design-an-ordered-stream](https://github.com/Sugindhara/sugi-sugindhara-java/tree/master/1656-design-an-ordered-stream) |
+## Data Stream
+|  |
+| ------- |
+| [1656-design-an-ordered-stream](https://github.com/Sugindhara/sugi-sugindhara-java/tree/master/1656-design-an-ordered-stream) |
 <!---LeetCode Topics End-->
