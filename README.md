@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0066-plus-one](https://github.com/Sugindhara/sugi-sugindhara-java/tree/master/0066-plus-one) |
+| [0118-pascals-triangle](https://github.com/Sugindhara/sugi-sugindhara-java/tree/master/0118-pascals-triangle) |
 | [0303-range-sum-query-immutable](https://github.com/Sugindhara/sugi-sugindhara-java/tree/master/0303-range-sum-query-immutable) |
 | [1472-design-browser-history](https://github.com/Sugindhara/sugi-sugindhara-java/tree/master/1472-design-browser-history) |
 | [1656-design-an-ordered-stream](https://github.com/Sugindhara/sugi-sugindhara-java/tree/master/1656-design-an-ordered-stream) |
@@ -80,4 +81,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1472-design-browser-history](https://github.com/Sugindhara/sugi-sugindhara-java/tree/master/1472-design-browser-history) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0118-pascals-triangle](https://github.com/Sugindhara/sugi-sugindhara-java/tree/master/0118-pascals-triangle) |
 <!---LeetCode Topics End-->
