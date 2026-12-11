@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/Sugindhara/sugi-sugindhara-java/tree/master/0303-range-sum-query-immutable) |
+| [0707-design-linked-list](https://github.com/Sugindhara/sugi-sugindhara-java/tree/master/0707-design-linked-list) |
 | [1472-design-browser-history](https://github.com/Sugindhara/sugi-sugindhara-java/tree/master/1472-design-browser-history) |
 | [1656-design-an-ordered-stream](https://github.com/Sugindhara/sugi-sugindhara-java/tree/master/1656-design-an-ordered-stream) |
 ## Data Stream
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0707-design-linked-list](https://github.com/Sugindhara/sugi-sugindhara-java/tree/master/0707-design-linked-list) |
 | [1472-design-browser-history](https://github.com/Sugindhara/sugi-sugindhara-java/tree/master/1472-design-browser-history) |
 ## Stack
 |  |
