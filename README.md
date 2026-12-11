@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/Sugindhara/sugi-sugindhara-java/tree/master/0412-fizz-buzz) |
+| [0771-jewels-and-stones](https://github.com/Sugindhara/sugi-sugindhara-java/tree/master/0771-jewels-and-stones) |
 ## Simulation
 |  |
 | ------- |
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0771-jewels-and-stones](https://github.com/Sugindhara/sugi-sugindhara-java/tree/master/0771-jewels-and-stones) |
 | [1656-design-an-ordered-stream](https://github.com/Sugindhara/sugi-sugindhara-java/tree/master/1656-design-an-ordered-stream) |
 ## Design
 |  |
