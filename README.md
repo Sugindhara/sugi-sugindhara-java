@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0066-plus-one](https://github.com/Sugindhara/sugi-sugindhara-java/tree/master/0066-plus-one) |
 | [0303-range-sum-query-immutable](https://github.com/Sugindhara/sugi-sugindhara-java/tree/master/0303-range-sum-query-immutable) |
+| [1472-design-browser-history](https://github.com/Sugindhara/sugi-sugindhara-java/tree/master/1472-design-browser-history) |
 | [1656-design-an-ordered-stream](https://github.com/Sugindhara/sugi-sugindhara-java/tree/master/1656-design-an-ordered-stream) |
 | [1672-richest-customer-wealth](https://github.com/Sugindhara/sugi-sugindhara-java/tree/master/1672-richest-customer-wealth) |
 | [1929-concatenation-of-array](https://github.com/Sugindhara/sugi-sugindhara-java/tree/master/1929-concatenation-of-array) |
@@ -53,13 +54,27 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/Sugindhara/sugi-sugindhara-java/tree/master/0303-range-sum-query-immutable) |
+| [1472-design-browser-history](https://github.com/Sugindhara/sugi-sugindhara-java/tree/master/1472-design-browser-history) |
 | [1656-design-an-ordered-stream](https://github.com/Sugindhara/sugi-sugindhara-java/tree/master/1656-design-an-ordered-stream) |
 ## Data Stream
 |  |
 | ------- |
+| [1472-design-browser-history](https://github.com/Sugindhara/sugi-sugindhara-java/tree/master/1472-design-browser-history) |
 | [1656-design-an-ordered-stream](https://github.com/Sugindhara/sugi-sugindhara-java/tree/master/1656-design-an-ordered-stream) |
 ## Prefix Sum
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/Sugindhara/sugi-sugindhara-java/tree/master/0303-range-sum-query-immutable) |
+## Linked List
+|  |
+| ------- |
+| [1472-design-browser-history](https://github.com/Sugindhara/sugi-sugindhara-java/tree/master/1472-design-browser-history) |
+## Stack
+|  |
+| ------- |
+| [1472-design-browser-history](https://github.com/Sugindhara/sugi-sugindhara-java/tree/master/1472-design-browser-history) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [1472-design-browser-history](https://github.com/Sugindhara/sugi-sugindhara-java/tree/master/1472-design-browser-history) |
 <!---LeetCode Topics End-->
